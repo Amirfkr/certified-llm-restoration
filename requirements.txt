@@ -1,0 +1,15 @@
+# Core numerics
+numpy>=1.26
+scipy>=1.11
+networkx>=3.2          # radiality / island checks on the topology graph
+pyyaml>=6.0            # experiment matrix (config/experiment.yaml)
+
+# Baselines (ported from Paper 1)
+pulp>=2.7              # MILP (sequential / rolling-horizon)
+# GA is hand-rolled in src/baselines/ga.py (no extra dep)
+
+# LLM clients
+requests>=2.31         # local Ollama HTTP + OpenAI-compatible gateways (AvalAI/GapGPT)
+
+# Dev
+pytest>=8.0

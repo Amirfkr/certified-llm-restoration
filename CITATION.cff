@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Certified-Safe Sequential Service Restoration via Counterexample-Guided LLM Replanning"
+authors:
+  - family-names: Afkar
+    given-names: Amir
+    orcid: "https://orcid.org/0009-0003-3885-7878"
+  - family-names: Nazarpour
+    given-names: Daryoush
+message: "If you use this code, please cite the accompanying paper (under review, IEEE Transactions on Smart Grid)."
