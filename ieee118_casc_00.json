@@ -1,0 +1,147 @@
+{
+ "summary": {
+  "net": "ieee118",
+  "scenario_id": "ieee118_casc_00",
+  "class": "cascading",
+  "proposer": "rule",
+  "model": "",
+  "replan_mode": "",
+  "reasoning_effort": "",
+  "json_mode": "",
+  "nothink_switch": "",
+  "max_tokens": "",
+  "status": "DONE",
+  "feasible_throughout": true,
+  "baseline_unserved_kw": 1306.2,
+  "final_unserved_kw": 0.0,
+  "restored_kw": 1306.2,
+  "restoration_ratio": 1.0,
+  "final_v_min": 0.9527,
+  "n_commits": 1,
+  "n_replans": 0,
+  "n_discards": 0,
+  "n_rollbacks": 0,
+  "n_switch_ops": 1,
+  "n_der_ops": 0,
+  "llm_calls": "",
+  "parse_failures": "",
+  "empty_content": "",
+  "reasoning_fallback": "",
+  "truncated_replies": "",
+  "wall_time_s": 0.0
+ },
+ "scenario": {
+  "id": "ieee118_casc_00",
+  "class": "cascading",
+  "initial_faults": [
+   32
+  ],
+  "cascading": [
+   [
+    3,
+    70
+   ]
+  ],
+  "baseline_unserved_kw": 1306.2,
+  "baseline_dead_buses": 18
+ },
+ "suite_meta": {
+  "net": "ieee118",
+  "load_scale": 0.3,
+  "seed": 1118,
+  "ders": [
+   {
+    "name": "DG1",
+    "bus": 77,
+    "p_kw": 200.0,
+    "p_max_kw": 400.0
+   }
+  ],
+  "budgets": {
+   "max_steps": 20,
+   "max_replans_per_step": 3,
+   "max_rollbacks": 5
+  },
+  "v_min": 0.95,
+  "v_max": 1.05,
+  "cascade_step": 3,
+  "generated": "2026-07-11 09:45:10",
+  "classes": {
+   "single": 8,
+   "sequential": 6,
+   "cascading": 6
+  }
+ },
+ "episode": {
+  "records": [
+   {
+    "step": -1,
+    "phase": "INIT",
+    "proposal": {
+     "faults": [
+      32
+     ]
+    },
+    "feasible": true,
+    "n_replans": 0,
+    "info": "",
+    "metrics": {
+     "served_kw": 6088.5432,
+     "unserved_kw": 724.3728000000001,
+     "v_min_pu": 0.9713471330562183,
+     "v_min_bus": 74,
+     "p_loss_kw": 75.12616751418199
+    },
+    "counterexample": null
+   },
+   {
+    "step": 0,
+    "phase": "COMMIT",
+    "proposal": {
+     "act": "close",
+     "branch": 122
+    },
+    "feasible": true,
+    "n_replans": 0,
+    "info": "",
+    "metrics": {
+     "served_kw": 6812.916,
+     "unserved_kw": 0.0,
+     "v_min_pu": 0.952698611103571,
+     "v_min_bus": 54,
+     "p_loss_kw": 122.19718781157225
+    },
+    "counterexample": null
+   },
+   {
+    "step": 1,
+    "phase": "DONE",
+    "proposal": {
+     "reason": "full service restored"
+    },
+    "feasible": true,
+    "n_replans": 0,
+    "info": "",
+    "metrics": {
+     "served_kw": 6812.916,
+     "unserved_kw": 0.0,
+     "v_min_pu": 0.952698611103571,
+     "v_min_bus": 54,
+     "p_loss_kw": 122.19718781157225
+    },
+    "counterexample": null
+   }
+  ],
+  "n_commits": 1,
+  "n_replans": 0,
+  "n_discards": 0,
+  "n_rollbacks": 0,
+  "n_switch_ops": 1,
+  "n_der_ops": 0,
+  "feasible_throughout": true,
+  "final_served_kw": 6812.916,
+  "final_unserved_kw": 0.0,
+  "final_v_min": 0.952698611103571,
+  "status": "DONE"
+ }
+}

@@ -1,0 +1,21 @@
+net,scenario_id,class,method,feasible_throughout,exact_feasible_final,baseline_unserved_kw,final_unserved_kw,restored_kw,restoration_ratio,final_v_min,n_ops,solver_status,cut_iterations,wall_time_s
+ieee69,ieee69_single_00,single,milp,True,True,384.7,384.7,0.0,0.0,0.9605,0,"no-incumbent (A feasible solution was not found, so no solution can be loaded. If using the appsi.solvers.Highs interface, you can set opt.config.load_solution=False. If using the environ.SolverFactory interface, you can set opt.solve(model, load_solutions = False). Then you can check results.termination_condition and results.best_feasible_objective before loading a solution.)",0,16.6
+ieee69,ieee69_single_01,single,milp,True,True,143.0,0.0,143.0,1.0,0.9674,1,optimal,0,0.2
+ieee69,ieee69_single_02,single,milp,True,True,174.8,0.0,174.8,1.0,0.9619,1,optimal,0,0.1
+ieee69,ieee69_single_03,single,milp,True,True,831.0,0.0,831.0,1.0,0.9669,1,optimal,0,0.1
+ieee69,ieee69_single_04,single,milp,True,True,831.0,0.0,831.0,1.0,0.9669,1,optimal,1,0.2
+ieee69,ieee69_single_05,single,milp,True,True,843.0,0.0,843.0,1.0,0.9665,1,optimal,1,0.3
+ieee69,ieee69_single_06,single,milp,True,True,279.2,0.0,279.2,1.0,0.9628,1,optimal,0,0.1
+ieee69,ieee69_single_07,single,milp,True,True,178.8,0.0,178.8,1.0,0.962,1,optimal,0,0.1
+ieee69,ieee69_seq_00,sequential,milp,True,True,1001.8,0.0,1001.8,1.0,0.9669,2,optimal,1,0.3
+ieee69,ieee69_seq_01,sequential,milp,True,True,1013.8,0.0,1013.8,1.0,0.9525,2,optimal,0,0.2
+ieee69,ieee69_seq_02,sequential,milp,True,True,1033.1,0.0,1033.1,1.0,0.966,2,optimal,1,0.3
+ieee69,ieee69_seq_03,sequential,milp,True,True,856.2,25.2,831.0,0.9706,0.9669,1,optimal,0,0.1
+ieee69,ieee69_seq_04,sequential,milp,True,True,1200.8,0.0,1200.8,1.0,0.9669,4,optimal,3,0.6
+ieee69,ieee69_seq_05,sequential,milp,True,True,340.3,0.0,340.3,1.0,0.9528,2,optimal,0,0.1
+ieee69,ieee69_casc_00,cascading,milp,True,True,1228.1,0.0,1228.1,1.0,0.9661,2,optimal,1,0.4
+ieee69,ieee69_casc_01,cascading,milp,True,True,858.4,27.4,831.0,0.9681,0.9669,1,optimal,0,0.4
+ieee69,ieee69_casc_02,cascading,milp,True,True,858.4,0.0,858.4,1.0,0.9729,2,optimal,0,0.3
+ieee69,ieee69_casc_03,cascading,milp,True,True,313.8,0.0,313.8,1.0,0.97,2,optimal,0,0.2
+ieee69,ieee69_casc_04,cascading,milp,True,True,1005.8,0.0,1005.8,1.0,0.9669,2,optimal,0,0.3
+ieee69,ieee69_casc_05,cascading,milp,True,True,754.5,754.5,0.0,0.0001,0.9636,0,"no-incumbent (A feasible solution was not found, so no solution can be loaded. If using the appsi.solvers.Highs interface, you can set opt.config.load_solution=False. If using the environ.SolverFactory interface, you can set opt.solve(model, load_solutions = False). Then you can check results.termination_condition and results.best_feasible_objective before loading a solution.)",0,26.0

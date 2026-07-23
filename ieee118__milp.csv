@@ -1,0 +1,21 @@
+net,scenario_id,class,method,feasible_throughout,exact_feasible_final,baseline_unserved_kw,final_unserved_kw,restored_kw,restoration_ratio,final_v_min,n_ops,solver_status,cut_iterations,wall_time_s
+ieee118,ieee118_single_00,single,milp,True,True,617.3,0.0,617.3,1.0,0.9574,1,optimal,0,0.4
+ieee118,ieee118_single_01,single,milp,True,True,868.7,0.0,868.7,1.0,0.9557,1,optimal,0,0.2
+ieee118,ieee118_single_02,single,milp,True,True,353.7,0.0,353.7,1.0,0.9638,1,optimal,0,0.2
+ieee118,ieee118_single_03,single,milp,True,True,578.9,0.0,578.9,1.0,0.9647,1,optimal,0,0.2
+ieee118,ieee118_single_04,single,milp,True,True,1327.4,0.0,1327.4,1.0,0.9689,3,optimal,0,0.7
+ieee118,ieee118_single_05,single,milp,True,True,621.0,0.0,621.0,1.0,0.9713,1,optimal,0,0.6
+ieee118,ieee118_single_06,single,milp,True,True,866.9,0.0,866.9,1.0,0.9713,3,optimal,0,1.0
+ieee118,ieee118_single_07,single,milp,True,True,347.8,0.0,347.8,1.0,0.9733,1,optimal,0,0.3
+ieee118,ieee118_seq_00,sequential,milp,True,True,1562.5,0.0,1562.5,1.0,0.9626,4,optimal,5,5.1
+ieee118,ieee118_seq_01,sequential,milp,True,True,1341.4,0.0,1341.4,1.0,0.9559,2,optimal,0,0.5
+ieee118,ieee118_seq_02,sequential,milp,True,True,1517.3,0.0,1517.3,1.0,0.9636,4,optimal,0,1.9
+ieee118,ieee118_seq_03,sequential,milp,True,True,3084.3,3893.2,0.0,0.0,0.9733,8,maxTimeLimit,7,97.3
+ieee118,ieee118_seq_04,sequential,milp,True,True,811.8,0.0,811.8,1.0,0.9713,2,optimal,0,0.4
+ieee118,ieee118_seq_05,sequential,milp,True,True,1267.7,0.0,1267.7,1.0,0.9594,2,optimal,0,0.2
+ieee118,ieee118_casc_00,cascading,milp,True,True,1306.2,0.0,1306.2,1.0,0.9658,6,optimal,0,2.4
+ieee118,ieee118_casc_01,cascading,milp,True,True,2252.6,4115.1,0.0,0.0,0.99,19,"no-incumbent (A feasible solution was not found, so no solution can be loaded. If using the appsi.solvers.Highs interface, you can set opt.config.load_solution=False. If using the environ.SolverFactory interface, you can set opt.solve(model, load_solutions = False). Then you can check results.termination_condition and results.best_feasible_objective before loading a solution.)",0,179.1
+ieee118,ieee118_casc_02,cascading,milp,True,True,1666.1,0.0,1666.1,1.0,0.9649,6,optimal,0,5.0
+ieee118,ieee118_casc_03,cascading,milp,True,True,1383.9,0.0,1383.9,1.0,0.9703,2,optimal,2,1.6
+ieee118,ieee118_casc_04,cascading,milp,True,True,1180.4,0.0,1180.4,1.0,0.9527,2,optimal,0,0.9
+ieee118,ieee118_casc_05,cascading,milp,True,True,1190.5,0.0,1190.5,1.0,0.9528,2,optimal,0,0.5
